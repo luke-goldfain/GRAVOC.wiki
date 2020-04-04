@@ -37,6 +37,7 @@ Advanced first-person loco-motion -  Movement inspired by the likes of Titan fal
 Gravity ball is a fairly unique concept that to my knowledge has not been explored mechanically in any other game. With the popularity of first-person shooters like Overwatch, TitanFall, and Rainbow Six Siege, The concept of a unique shooter such as gravity ball can fit comfortably in between the industry leaders in the genre. We know our market and we’re still closely involved with these sorts of communities, thus it would be easy to find a large number of people interested in testing the game.
 
 ### Market Research
-Based on a Nelsen gaming report in 2016 most gamers discover games through word of mouth(42%), followed by television advertisements(35%), and third being social media(28%). Because of modern trends it can be assumed in 2020 with the growth of social media and the decline of cable television it's likely social media discovery for gamers has overtaken television. We will focus our marketing on word of mouth and social media in order to increase our discoverability. 
-Monetization Plan summary
+Based on a Nelsen gaming report in 2016 most gamers discover games through word of mouth(42%), followed by television advertisements(35%), and third being social media(28%). Because of modern trends it can be assumed in 2020 with the growth of social media and the decline of cable television it's likely social media discovery for gamers has overtaken television. We will focus our marketing on word of mouth and social media in order to increase our discoverability. This is because our resources are very limited, but everyone on the team has connections within various gaming communities and by reaching out to friends and asking those friends to reach out to others we can at least get more than 50 downloads after we release the project on Itch.io.
+
+### Monetization Plan 
 The game is free to play.
