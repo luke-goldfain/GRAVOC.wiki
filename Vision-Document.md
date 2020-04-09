@@ -43,5 +43,6 @@ Based on a Nelsen gaming report in 2016 most gamers discover games through word 
 Arena Shooters on average have seen a decrease in market share, losing out to other fps genres that offer more complex rules and objectives than shoot the other guy first. For those players still interested in the traditional arena shooter formula games like the Annual release of Call of Duty and the less frequent Halo release holds the majority of the market share. A competitive game currently on the market that closely resembles what we are trying to turn Gravoc is Quake Champions. 
 
 Quake Champions was released in 2017 as a free to play gon steam. Quake champions had around 2 million downloads but today they have between one and two thousand players per day. This is all according to the latest data on steam spy. Quake is a legendary franchise in the arena shooter space but the game does not currently have the support to justify its existence. This leaves us in a difficult spot considering the nature of our game, we would need to focus on innovation to increase our marketability. 
+
 ### Monetization Plan 
 The game is free to play.
